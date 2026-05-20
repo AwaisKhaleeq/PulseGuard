@@ -1,0 +1,33 @@
+# Local Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Python Caches & Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+ENV/
+*.db
+*.sqlite3
+
+# Node/Frontend Builds & Dependencies
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+
+# Vercel Configuration & Deployments
+.vercel/
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp

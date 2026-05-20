@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import "tailwindcss";
+
+*{
+    overflow-x: hidden;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+body, html{
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+h1, h2, h3, h4, h5, h6, p{
+    overflow: hidden;
+}
+a{
+    text-decoration: none;
+}
+li{
+    list-style-type: none;
+}
+
+/* Variables */
+:root{
+    --side-bar-color: #212529;
+    --black-color: #000000;
+    --white-color: #FFFFFF;
+}
+
+/* Hide scrollbar but keep scroll functionality */
+.scrollbar-hide::-webkit-scrollbar {
+    display: none !important; /* Chrome, Safari, Edge */
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none !important; /* IE and Edge */
+    scrollbar-width: none !important; /* Firefox */
+  }
+  

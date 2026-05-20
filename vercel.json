@@ -1,0 +1,32 @@
+{
+  "builds": [
+    {
+      "src": "api/index.py",
+      "use": "@vercel/python"
+    },
+    {
+      "src": "package.json",
+      "use": "@vercel/static-build",
+      "config": {
+        "distDir": "frontend/dist"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(health|auth|machines|sensors|ingest|alarms|tickets|reports|audit|datasources|user_roles)(/.*)?",
+      "dest": "api/index.py"
+    },
+    {
+      "src": "/(docs|redoc|openapi.json)",
+      "dest": "api/index.py"
+    },
+    {
+      "handle": "filesystem"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/index.html"
+    }
+  ]
+}
